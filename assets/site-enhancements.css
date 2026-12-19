@@ -399,3 +399,6 @@
 .lb-count{position:absolute;bottom:2vw;left:50%;transform:translateX(-50%);color:#ddd;font:600 14px/1 "Barlow",sans-serif;letter-spacing:.1em}
 
 .media-episode p.media-summary{margin-top:12px;color:#d7dfd7;font-size:15px;line-height:1.7}
+
+/* English subtitles on CCTV videos */
+video::cue{font-size:0.95em;line-height:1.35;background:rgba(0,0,0,.72);color:#fff;}
