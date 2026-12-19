@@ -14,7 +14,7 @@
     language.href = isChinese ? `../${file}` : `zh-cn/${file}`;
     language.textContent = isChinese ? "EN" : "中文";
     language.setAttribute("aria-label", isChinese ? "Switch to English" : "切换到中文");
-    nav.insertBefore(language, hamburger || null);
+    nav.insertBefore(language, hamburger && hamburger.parentNode === nav ? hamburger : null);
   }
 
   if (mobileMenu && !mobileMenu.querySelector(".language-switch")) {
@@ -36,6 +36,18 @@
     video.setAttribute("controlsList", "nodownload noremoteplayback");
     video.disablePictureInPicture = true;
     video.addEventListener("contextmenu", (event) => event.preventDefault());
+  });
+
+  document.querySelectorAll(".wire-saw-field").forEach((section) => {
+    const video = section.querySelector("video");
+    if (!video) return;
+    section.querySelectorAll(".ws-jump").forEach((button) => {
+      button.addEventListener("click", () => {
+        video.currentTime = Number(button.dataset.t) || 0;
+        video.play().catch(() => {});
+        video.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    });
   });
 
 })();

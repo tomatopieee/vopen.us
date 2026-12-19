@@ -402,3 +402,13 @@
 
 /* English subtitles on CCTV videos */
 video::cue{font-size:0.95em;line-height:1.35;background:rgba(0,0,0,.72);color:#fff;}
+
+/* Wire saw job-site video */
+.wire-saw-field-video{margin:28px 0 0;max-width:960px;}
+.wire-saw-field-video video{width:100%;display:block;background:#000;border:1px solid var(--border,#2a2a2a);}
+.wire-saw-field-video figcaption{margin-top:12px;font-size:14px;color:var(--steel,#9aa);line-height:1.6;}
+.wire-saw-steps{list-style:none;margin:24px 0;padding:0;max-width:960px;display:grid;gap:10px;}
+.wire-saw-steps li{display:flex;gap:16px;padding:12px 16px;border:1px solid var(--border,#2a2a2a);font-size:14px;line-height:1.7;color:var(--steel,#9aa);}
+.wire-saw-steps strong{font-family:"Share Tech Mono",monospace;color:var(--green,#7ddc4f);min-width:44px;}
+.ws-jump{flex:none;min-width:72px;padding:4px 10px;font-family:"Share Tech Mono",monospace;font-size:13px;color:#0b0b0b;background:var(--green,#7ddc4f);border:0;cursor:pointer;align-self:flex-start;}
+.ws-jump:hover{filter:brightness(1.12);}
