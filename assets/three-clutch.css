@@ -1,0 +1,34 @@
+
+.tc-section{padding:96px 6vw;border-top:1px solid var(--border,#2a2a2a)}
+.tc-layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.tc-card{background:var(--panel,#151515);border:1px solid var(--border,#2a2a2a);padding:24px}
+.tc-card.tc-front{border-color:var(--green,#7cff00);box-shadow:0 0 0 1px var(--green,#7cff00) inset}
+.tc-card span{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:2px;color:var(--green,#7cff00);text-transform:uppercase}
+.tc-card h3{margin:10px 0 8px;font-size:20px}
+.tc-card p,.tc-analogy p,.tc-results span{color:var(--steel,#aaa);line-height:1.7;font-size:15px}
+.tc-analogy{margin-top:28px;border-left:3px solid var(--green,#7cff00);padding:6px 0 6px 20px;display:grid;gap:8px}
+.tc-subtitle{margin:48px 0 16px;font-size:22px}
+.tc-table-wrap{overflow-x:auto}
+.tc-table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+.tc-table th,.tc-table td{border:1px solid var(--border,#2a2a2a);padding:12px 14px;text-align:left;vertical-align:top}
+.tc-table th{font-weight:600}
+.tc-table .tc-best{background:rgba(124,255,0,.08);color:var(--green,#7cff00)}
+.tc-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.tc-results article{background:var(--panel,#151515);border:1px solid var(--border,#2a2a2a);padding:22px;display:grid;gap:6px}
+.tc-results strong{font-size:30px;color:var(--green,#7cff00)}
+.tc-video-slot,.photo-slot{margin-top:28px;border:2px dashed var(--border,#444);color:var(--steel,#aaa);display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Share Tech Mono',monospace;letter-spacing:1px;min-height:200px;padding:16px}
+.photo-slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.photo-slot{margin-top:0;min-height:180px;aspect-ratio:4/3}
+.footer-social{font-size:13px;color:var(--steel,#aaa);margin:6px 0}
+@media (max-width:820px){.tc-layers,.tc-results,.photo-slots{grid-template-columns:1fr}}
+
+/* 2026-12-17: all three layer cards look the same (none is clickable); antenna animation beside the analogy; vault-wall field video */
+.tc-card.tc-front{border-color:var(--border,#2a2a2a);box-shadow:none}
+.tc-explain,.tc-field{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);gap:32px;align-items:center;margin-top:28px}
+.tc-explain .tc-analogy{margin-top:0}
+.tc-field{grid-template-columns:minmax(240px,340px) minmax(0,1fr)}
+.tc-field p{color:var(--steel,#aaa);line-height:1.7;font-size:15px}
+.tc-video{margin:0;border:1px solid var(--border,#2a2a2a);background:#000}
+.tc-video video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.tc-video figcaption{padding:10px 12px;color:var(--steel,#aaa);font-size:13px;line-height:1.5;border-top:1px solid var(--border,#2a2a2a)}
+@media (max-width:820px){.tc-explain,.tc-field{grid-template-columns:1fr}.tc-video{max-width:360px}}
