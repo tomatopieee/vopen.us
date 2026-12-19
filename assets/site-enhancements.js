@@ -32,4 +32,10 @@
     link.setAttribute("aria-disabled", "true");
   });
 
+  document.querySelectorAll("video").forEach((video) => {
+    video.setAttribute("controlsList", "nodownload noremoteplayback");
+    video.disablePictureInPicture = true;
+    video.addEventListener("contextmenu", (event) => event.preventDefault());
+  });
+
 })();
