@@ -412,3 +412,5 @@ video::cue{font-size:0.95em;line-height:1.35;background:rgba(0,0,0,.72);color:#f
 .wire-saw-steps strong{font-family:"Share Tech Mono",monospace;color:var(--green,#7ddc4f);min-width:44px;}
 .ws-jump{flex:none;min-width:72px;padding:4px 10px;font-family:"Share Tech Mono",monospace;font-size:13px;color:#0b0b0b;background:var(--green,#7ddc4f);border:0;cursor:pointer;align-self:flex-start;}
 .ws-jump:hover{filter:brightness(1.12);}
+.wire-saw-guard{margin-top:20px;padding:18px 20px;border-left:3px solid var(--green,#7ddc4f);background:rgba(125,220,79,.06);color:var(--white,#fff);}
+.wire-saw-guard strong{color:var(--green,#7ddc4f);}
