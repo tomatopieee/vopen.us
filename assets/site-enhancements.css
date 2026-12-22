@@ -414,3 +414,11 @@ video::cue{font-size:0.95em;line-height:1.35;background:rgba(0,0,0,.72);color:#f
 .ws-jump:hover{filter:brightness(1.12);}
 .wire-saw-guard{margin-top:20px;padding:18px 20px;border-left:3px solid var(--green,#7ddc4f);background:rgba(125,220,79,.06);color:var(--white,#fff);}
 .wire-saw-guard strong{color:var(--green,#7ddc4f);}
+
+.v5-motor{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-top:28px;border:1px solid var(--border,#333);}
+.v5-motor img{width:100%;display:block;background:#fff;}
+.v5-motor>div{padding:20px;}
+.v5-motor h3{font-size:28px;margin:0 0 12px;color:var(--white,#fff);}
+.v5-motor p,.v5-motor li{color:var(--steel,#aaa);font-size:15px;line-height:1.8;}
+.v5-motor ul{margin:12px 0 0;padding-left:18px;}
+@media (max-width:820px){.v5-motor{grid-template-columns:1fr;gap:0}}
