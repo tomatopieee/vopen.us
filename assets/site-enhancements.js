@@ -50,4 +50,48 @@
     });
   });
 
+  document.querySelectorAll("form.contact-form").forEach((form) => {
+    const button = form.querySelector(".form-submit");
+    const status = form.querySelector(".form-status");
+    if (!button || !status || !window.fetch) return;
+    const text = isChinese
+      ? { busy: "正在发送…", ok: "留言已收到，谢谢！我们会尽快回复您。", fail: "没有发送成功，请直接发邮件到 vopen88888@gmail.com。" }
+      : { busy: "Sending…", ok: "Thank you! We have received your message and will reply soon.", fail: "Your message could not be sent. Please email us at vopen88888@gmail.com." };
+    const show = (message, color) => {
+      status.textContent = message;
+      status.style.color = color;
+      status.style.display = "block";
+    };
+    let sending = false;
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (sending) return;
+      sending = true;
+      const label = button.textContent;
+      button.disabled = true;
+      button.textContent = text.busy;
+      status.style.display = "none";
+      const abort = new AbortController();
+      const timer = setTimeout(() => abort.abort(), 20000);
+      try {
+        const response = await fetch(form.action, {
+          method: "POST",
+          body: new FormData(form),
+          headers: { Accept: "application/json" },
+          signal: abort.signal,
+        });
+        if (!response.ok) throw new Error(String(response.status));
+        form.reset();
+        show(text.ok, "#22c55e");
+      } catch (error) {
+        show(text.fail, "#f87171");
+      } finally {
+        clearTimeout(timer);
+        button.disabled = false;
+        button.textContent = label;
+        sending = false;
+      }
+    });
+  });
+
 })();
