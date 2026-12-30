@@ -422,3 +422,6 @@ video::cue{font-size:0.95em;line-height:1.35;background:rgba(0,0,0,.72);color:#f
 .v5-motor p,.v5-motor li{color:var(--steel,#aaa);font-size:15px;line-height:1.8;}
 .v5-motor ul{margin:12px 0 0;padding-left:18px;}
 @media (max-width:820px){.v5-motor{grid-template-columns:1fr;gap:0}}
+
+/* 2026-12-30 saw cart photos */
+.product-photo.cover img{aspect-ratio:3/4;object-fit:cover;padding:0}
