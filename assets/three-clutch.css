@@ -32,3 +32,14 @@
 .tc-video video{display:block;width:100%;aspect-ratio:9/16;background:#000}
 .tc-video figcaption{padding:10px 12px;color:var(--steel,#aaa);font-size:13px;line-height:1.5;border-top:1px solid var(--border,#2a2a2a)}
 @media (max-width:820px){.tc-explain,.tc-field{grid-template-columns:1fr}.tc-video{max-width:360px}}
+
+/* 2026-12-30: each video gets a large title saying what it shows; bigger videos */
+.tc-explain,.tc-field{gap:clamp(32px,5vw,72px);margin-top:56px}
+.tc-explain{grid-template-columns:minmax(0,1fr) minmax(300px,420px)}
+.tc-field{grid-template-columns:minmax(300px,420px) minmax(0,1fr)}
+.tc-eyebrow{display:block;font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:2px;color:var(--green,#7cff00);text-transform:uppercase}
+.tc-big{margin:14px 0 18px;font-size:clamp(32px,4.2vw,54px);line-height:1.15;text-wrap:balance}
+.tc-lead>p{margin:0;max-width:34em;color:var(--steel,#aaa);font-size:18px;line-height:1.7}
+.tc-lead .tc-analogy{margin-top:32px}
+.tc-lead .tc-analogy .tc-eyebrow{font-size:12px}
+@media (max-width:820px){.tc-explain,.tc-field{grid-template-columns:1fr;gap:24px}.tc-field .tc-lead{order:-1}.tc-video{max-width:440px}.tc-lead>p{font-size:16px}}
